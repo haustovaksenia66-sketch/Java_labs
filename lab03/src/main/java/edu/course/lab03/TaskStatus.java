@@ -1,4 +1,4 @@
-package edu.course.lab02;
+package edu.course.lab03;
 
 public enum TaskStatus {
     TODO,
